@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode, SVGProps } from "react";
+import type { ReactElement, ReactNode, SVGProps } from "react";
 import { useEffect, useRef, useState } from "react";
 
 type IconName =
@@ -24,7 +24,7 @@ type RevealSectionProps = {
 
 const iconLibrary: Record<
   IconName,
-  (props: SVGProps<SVGSVGElement>) => JSX.Element
+  (props: SVGProps<SVGSVGElement>) => ReactElement
 > = {
   calendar: (props) => (
     <svg
